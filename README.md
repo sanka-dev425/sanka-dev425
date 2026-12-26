@@ -47,6 +47,19 @@ My work centres on building systems that hold up under real operational constrai
   <tbody>
     <tr>
       <td valign="top">
+        <a href="https://museflow-ai-482.pages.dev/"><b>MuseFlow AI Studio</b></a><br/>
+        <sub>Commercial SaaS &amp; Desktop</sub>
+      </td>
+      <td valign="top">
+        Windows WebView2 workstation &amp; Cloudflare edge platform featuring multi-account 429 failover routing, FFmpeg 9:16 mastering, collision-guarded publishing, Google OAuth, and Ed25519 HWID licensing.
+      </td>
+      <td valign="top">
+        <code>Python</code> <code>FastAPI</code> <code>React</code><br/>
+        <code>Cloudflare D1</code> <code>SQLite</code> <code>FFmpeg</code>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
         <a href="https://github.com/sanka-dev425/argustraffic-ai"><b>ArgusTraffic AI</b></a><br/>
         <sub>Edge Vision &amp; Telemetry</sub>
       </td>
@@ -110,8 +123,8 @@ My work centres on building systems that hold up under real operational constrai
 | :--- | :--- |
 | **Languages** | `TypeScript` · `Python` · `JavaScript` · `Java` · `C++` · `SQL` |
 | **Frontend** | `React` · `Next.js` · `Tailwind CSS` · `HTML5` · `CSS3` |
-| **Backend & Data** | `Node.js` · `Express` · `FastAPI` · `PostgreSQL` · `MySQL` · `Redis` · `MongoDB` |
-| **Applied AI** | `PyTorch` · `YOLOv8` · `LangGraph` · `ChromaDB` · `RAG` · `Pandas` · `NumPy` |
+| **Backend & Data** | `Node.js` · `Express` · `FastAPI` · `PostgreSQL` · `MySQL` · `SQLite` · `Cloudflare D1` · `Redis` · `MongoDB` |
+| **Applied AI** | `PyTorch` · `YOLOv8` · `LangGraph` · `ChromaDB` · `RAG` · `Pandas` · `NumPy` · `FFmpeg` |
 | **Security & Infra** | `OWASP` · `RBAC` · `Wireshark` · `Docker` · `Linux` · `Nginx` · `GitHub Actions` |
 
 <br/>
