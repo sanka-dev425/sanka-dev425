@@ -47,6 +47,19 @@ My work centres on building systems that hold up under real operational constrai
   <tbody>
     <tr>
       <td valign="top">
+        <a href="https://hypercast-studio.pages.dev/"><b>HyperCast Studio</b></a><br/>
+        <sub>Commercial Broadcast &amp; Desktop</sub>
+      </td>
+      <td valign="top">
+        Capture-card-grade mobile-to-PC streaming suite featuring MediaFoundation D3D11 zero-copy decoding, 165Hz motion-vector frame generation, 8 live HLSL color shaders, DirectShow Virtual Camera/Audio, 48 kHz WASAPI DSP, Wi-Fi ADB &amp; iOS usbmuxd detection, and ECDSA P-256 Cloudflare D1 licensing.
+      </td>
+      <td valign="top">
+        <code>C++20</code> <code>Direct3D 11</code> <code>.NET 10</code><br/>
+        <code>React 19</code> <code>Cloudflare D1</code> <code>DirectShow</code>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
         <a href="https://museflow-ai-482.pages.dev/"><b>MuseFlow AI Studio</b></a><br/>
         <sub>Commercial SaaS &amp; Desktop</sub>
       </td>
