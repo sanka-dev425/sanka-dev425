@@ -51,11 +51,11 @@ My work centres on building systems that hold up under real operational constrai
         <sub>Commercial Broadcast &amp; Desktop</sub>
       </td>
       <td valign="top">
-        Capture-card-grade mobile-to-PC streaming suite featuring MediaFoundation D3D11 zero-copy decoding, 165Hz motion-vector frame generation, 8 live HLSL color shaders, DirectShow Virtual Camera/Audio, 48 kHz WASAPI DSP, Wi-Fi ADB &amp; iOS usbmuxd detection, and ECDSA P-256 Cloudflare D1 licensing.
+        Capture-card-grade mobile-to-PC streaming suite featuring MediaFoundation D3D11 zero-copy decoding, 165Hz motion-vector frame generation, 8 live HLSL color shaders, DirectShow Virtual Camera/Audio, 48 kHz WASAPI DSP, and Wi-Fi ADB &amp; iOS USB detection.
       </td>
       <td valign="top">
         <code>C++20</code> <code>Direct3D 11</code> <code>.NET 10</code><br/>
-        <code>React 19</code> <code>Cloudflare D1</code> <code>DirectShow</code>
+        <code>React 19</code> <code>DirectShow</code> <code>HLSL</code>
       </td>
     </tr>
     <tr>
@@ -64,11 +64,11 @@ My work centres on building systems that hold up under real operational constrai
         <sub>Commercial SaaS &amp; Desktop</sub>
       </td>
       <td valign="top">
-        Windows WebView2 workstation &amp; Cloudflare edge platform featuring multi-account 429 failover routing, FFmpeg 9:16 mastering, collision-guarded publishing, Google OAuth, and Ed25519 HWID licensing.
+        Windows WebView2 workstation &amp; cloud media platform featuring multi-account failover routing, FFmpeg 9:16 vertical video mastering, Character DNA locking, and collision-guarded multi-channel publishing.
       </td>
       <td valign="top">
         <code>Python</code> <code>FastAPI</code> <code>React</code><br/>
-        <code>Cloudflare D1</code> <code>SQLite</code> <code>FFmpeg</code>
+        <code>FFmpeg</code> <code>SQLite</code>
       </td>
     </tr>
     <tr>
