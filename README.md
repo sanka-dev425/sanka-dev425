@@ -10,7 +10,7 @@
   <a href="https://sanka-dev425.github.io" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-sanka--dev425.github.io-0c0c0e?style=flat-square&labelColor=18181b" alt="Portfolio" /></a>&nbsp;
   <a href="https://sanka-dev425.github.io/resume.pdf" target="_blank"><img src="https://img.shields.io/badge/RESUME-Download_PDF-0c0c0e?style=flat-square&labelColor=18181b" alt="Resume PDF" /></a>&nbsp;
   <a href="https://linkedin.com/in/saptha-sanka" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-saptha--sanka-0c0c0e?style=flat-square&labelColor=18181b" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://www.credly.com/users/saptha-sanka" target="_blank"><img src="https://img.shields.io/badge/CREDLY-24_Verified-0c0c0e?style=flat-square&labelColor=18181b" alt="Credly" /></a>&nbsp;
+  <a href="https://www.credly.com/users/saptha-sanka" target="_blank"><img src="https://img.shields.io/badge/CREDLY-Verified-0c0c0e?style=flat-square&labelColor=18181b" alt="Credly" /></a>&nbsp;
   <a href="mailto:sapthasanka@gmail.com"><img src="https://img.shields.io/badge/EMAIL-sapthasanka%40gmail.com-0c0c0e?style=flat-square&labelColor=18181b" alt="Email" /></a>
 </div>
 
@@ -144,7 +144,7 @@ My work centres on building systems that hold up under real operational constrai
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-### 04 · Accreditations (24 Verified)
+### 04 · Accreditations 
 
 <details>
   <summary><b>View key industry credentials across AI, Security &amp; Full-Stack</b></summary>
